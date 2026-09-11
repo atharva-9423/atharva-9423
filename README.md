@@ -3,7 +3,7 @@
 > Learning velocity and project potential.
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=atharva-9423&theme=satan&mode=light" />
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=atharva-9423&theme=satan&mode=light&v=2" />
     <img src="https://www.gitskins.com/api/section/hero?username=atharva-9423&theme=satan" alt="atharva-9423 hero section" />
   </picture>
 </p>
